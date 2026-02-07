@@ -1,9 +1,9 @@
 {
-    "recommendations": [
-        "whosydd.prettier-config",
-        "esbenp.prettier-vscode",
-        "PKief.material-icon-theme",
-        "styled-components.vscode-styled-components",
-        "pflannery.vscode-versionlens"
-    ]
+  "recommendations": [
+    "whosydd.prettier-config",
+    "esbenp.prettier-vscode",
+    "PKief.material-icon-theme",
+    "styled-components.vscode-styled-components",
+    "legalfina.npm-version-lens"
+  ]
 }
